@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="en" data-role="lead">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scott Boddye</title>
+<meta name="description" content="Scott Boddye: tango dancer, founder of Mundo Tango, and IT operations manager at IntusCare. Saying yes to the universe, one city and one dance at a time.">
+<meta name="theme-color" content="#14181d">
+<meta property="og:title" content="Scott Boddye">
+<meta property="og:description" content="Tango dancer. Founder of Mundo Tango. IT at IntusCare. Saying yes to the universe.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://boddye.com/">
+<meta property="og:image" content="https://boddye.com/img/og.jpg">
+<link rel="preload" as="image" media="(max-aspect-ratio: 4/5)" imagesrcset="img/ap-hero-p-828.webp 828w, img/ap-hero-p-1333.webp 1333w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-aspect-ratio: 4/5)" imagesrcset="img/studio-seated-1200.webp 1200w, img/studio-seated.webp 2400w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/fraunces.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/figtree.woff2">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2304121a'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%2322d3ee' stroke-width='2.4'/%3E%3C/svg%3E">
+<style>
+/* THE CLEARING. Art direction: out of the dark pines into golden-hour light. The page is one tanda:
+   the invitation, four songs, a cortina, the next tanda. Photographs: Alexandros Parotidis (forest, 2025), Gustavo Piola (studio, 2024), festival photographers.
+   Palette: Mundo Tango Neon Nights (nn.css, locked). Teal while you lead, gold while you follow; warmth comes only from the photos and light overlays.
+   Type: Fraunces (display) / Figtree (text) / Spline Sans Mono (labels). */
+@font-face{font-family:Fraunces;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/fraunces.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-italic.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:300 800;font-display:swap;src:url(fonts/figtree.woff2) format("woff2")}
+@font-face{font-family:"Spline Sans Mono";font-weight:400 600;font-display:swap;src:url(fonts/splinemono.woff2) format("woff2")}
+:root{
+  color-scheme:dark;
+  --abyss:#14181d;--navy:#1b2027;--navy2:#232932;--cream:#f5efe0;--cobalt:#9db3cc;--teal:#d9b47a;--purple:#d9b47a;--gold:#d9b47a;
+  --ac:var(--teal);--ac-soft:rgba(217,180,122,.28);--now:var(--gold);
+  --text:rgba(245,239,224,.88);--muted:rgba(245,239,224,.72);--faint:rgba(245,239,224,.56);--line:rgba(245,239,224,.14);
+  --serif:Fraunces,Georgia,"Times New Roman",serif;--ui:Figtree,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:"Spline Sans Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --ease:cubic-bezier(.16,1,.3,1);
+  --pine:#14181d;--amber:#c9a063;--dusk:rgba(27,32,39,.85); /* overlays and gradients only, never text */
+}
+html[data-role="follow"]{--now:var(--cream)}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--abyss);color:var(--text);font:400 clamp(17px,.96rem + .3vw,19px)/1.65 var(--ui);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:var(--ac);text-underline-offset:3px}
+a:hover{color:var(--cream)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+p{margin:0 0 1.1em}
+.wrap{width:min(1280px,100% - 40px);margin-inline:auto}
+.draft{background:var(--gold);color:var(--abyss);font:500 12px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;text-align:center;padding:8px 16px}
+.eyebrow{font:500 13px/1.3 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--ac);margin:0 0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:300;color:var(--cream);margin:0;font-variation-settings:"SOFT" 100,"WONK" 1;text-wrap:balance}
+h2{font-size:clamp(40px,6.4vw,104px);line-height:.96;letter-spacing:-.03em;word-spacing:.06em}
+h2 em,h1 em{font-style:italic;font-weight:300}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgb(4 18 26/.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;justify-content:space-between;padding-block:12px}
+.mark{font:italic 400 24px/1 var(--serif);color:var(--cream);text-decoration:none;letter-spacing:-.02em}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0}
+.nav ul a{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-decoration:none;white-space:nowrap}
+.nav ul a:hover{color:var(--ac)}
+.role{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgb(11 26 43/.7)}
+.rlab{font:400 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-right:10px}
+.rwrap{display:flex;align-items:center;margin:0 0 28px}
+.role button{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:transparent;border:0;border-radius:999px;padding:11px 16px;cursor:pointer;transition:background .3s var(--ease),color .3s}
+.role button[aria-pressed="true"]{background:var(--ac);color:var(--abyss)}
+/* tanda dial: four songs, filled as you pass them */
+.dial{display:inline-flex;gap:6px;margin-left:12px;vertical-align:middle}
+.dial i{width:7px;height:7px;border-radius:50%;border:1px solid var(--ac);transition:background .5s var(--ease),box-shadow .5s}
+html[data-song="1"] .dial i:nth-child(-n+1),html[data-song="2"] .dial i:nth-child(-n+2),html[data-song="3"] .dial i:nth-child(-n+3),html[data-song="4"] .dial i{background:var(--ac);box-shadow:0 0 8px var(--ac-soft)}
+
+/* hero: the light arrives */
+.hero{position:relative;min-height:max(100svh - 90px,640px);isolation:isolate;display:flex;align-items:center;justify-content:flex-start;overflow:hidden;background:var(--pine)}
+.hero picture{position:absolute;inset:0;z-index:-3}
+.hero .bg{width:100%;height:100%;object-fit:cover;object-position:62% 14%;animation:settle 2.4s var(--ease) both}
+@keyframes settle{from{transform:scale(1.07)}to{transform:none}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,24,29,.86) 0%,rgba(20,24,29,.5) 34%,transparent 58%),linear-gradient(0deg,rgba(20,24,29,.6) 0%,transparent 24%)}
+html[data-role="follow"] .hero::after{background:linear-gradient(90deg,rgba(20,24,29,.86) 0%,rgba(20,24,29,.5) 34%,transparent 58%),linear-gradient(0deg,rgba(20,24,29,.6) 0%,transparent 24%),linear-gradient(rgba(255,207,92,.1),rgba(255,207,92,.1))}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--dusk);opacity:0;pointer-events:none;animation:veil 1.6s var(--ease) .1s both}
+@keyframes veil{from{opacity:1}to{opacity:0}}
+.sun{position:absolute;z-index:-2;width:90vmax;aspect-ratio:1;right:-30vmax;top:-38vmax;border-radius:50%;background:radial-gradient(closest-side,rgba(242,166,90,.5),rgba(255,207,92,.16) 45%,transparent 70%);mix-blend-mode:screen;pointer-events:none;animation:sunrise 2.4s var(--ease) .3s both}
+@keyframes sunrise{from{transform:translate(18%,-12%) scale(.8);opacity:0}to{transform:none;opacity:1}}
+.hero>.wrap{padding-block:clamp(40px,8vh,96px);width:min(1280px,100% - 40px);display:flex;justify-content:flex-start}
+.cr-m{display:none}
+.hero .eyebrow,.hero .say,.hero h1{text-shadow:0 1px 3px rgba(20,24,29,.9),0 0 18px rgba(20,24,29,.85)}
+.hero .copy{max-width:min(620px,50%)}
+h1{font-size:clamp(58px,8.4vw,140px);line-height:.93;letter-spacing:-.03em;word-spacing:.08em;max-width:6.4em;margin:0 0 26px}
+h1 em{color:var(--ac);text-shadow:0 0 28px var(--ac-soft);animation:ignite 1.4s var(--ease) 1.6s both}
+@keyframes ignite{from{color:var(--cream);text-shadow:0 0 0 transparent}}
+.say{font:300 clamp(19px,1.5vw + 8px,26px)/1.4 var(--ui);color:var(--text);max-width:30ch;min-height:4.2em;text-wrap:balance;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center}
+/* golden dust: drifts only while you scroll (static where scroll timelines are unsupported) */
+.dust{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
+.dust::before,.dust::after{content:"";position:absolute;inset:-50% 0 0 0;mix-blend-mode:screen;animation:dustin 4s ease-out both}
+.dust::before{background:radial-gradient(1.5px 1.5px at 8% 22%,rgba(255,214,140,.85),transparent),radial-gradient(1.5px 1.5px at 18% 61%,rgba(255,214,140,.8),transparent),radial-gradient(2px 2px at 27% 35%,rgba(255,214,140,.7),transparent),radial-gradient(1.5px 1.5px at 33% 80%,rgba(255,214,140,.8),transparent),radial-gradient(1.5px 1.5px at 41% 14%,rgba(255,214,140,.85),transparent),radial-gradient(2px 2px at 49% 52%,rgba(255,214,140,.6),transparent),radial-gradient(1.5px 1.5px at 57% 27%,rgba(255,214,140,.8),transparent),radial-gradient(1.5px 1.5px at 63% 71%,rgba(255,214,140,.75),transparent),radial-gradient(2px 2px at 72% 40%,rgba(255,214,140,.7),transparent),radial-gradient(1.5px 1.5px at 80% 88%,rgba(255,214,140,.8),transparent),radial-gradient(1.5px 1.5px at 88% 18%,rgba(255,214,140,.85),transparent),radial-gradient(2px 2px at 94% 58%,rgba(255,214,140,.6),transparent)}
+.dust::after{filter:blur(1px);background:radial-gradient(3px 3px at 12% 45%,rgba(255,214,140,.35),transparent),radial-gradient(3px 3px at 23% 9%,rgba(255,214,140,.3),transparent),radial-gradient(4px 4px at 37% 66%,rgba(255,214,140,.3),transparent),radial-gradient(3px 3px at 52% 33%,rgba(255,214,140,.35),transparent),radial-gradient(4px 4px at 66% 12%,rgba(255,214,140,.3),transparent),radial-gradient(3px 3px at 77% 63%,rgba(255,214,140,.35),transparent),radial-gradient(4px 4px at 90% 37%,rgba(255,214,140,.3),transparent)}
+@keyframes dustin{from{opacity:0}to{opacity:1}}
+@supports (animation-timeline:scroll()){
+  .dust::before{animation:dustin 4s ease-out both,drift linear both;animation-timeline:auto,scroll(root)}
+  .dust::after{animation:dustin 4s ease-out both,drift2 linear both;animation-timeline:auto,scroll(root)}
+  @keyframes drift{to{transform:translate3d(-4vw,-33%,0)}}
+  @keyframes drift2{to{transform:translate3d(3vw,-20%,0)}}
+}
+.btn{display:inline-block;padding:15px 28px;border-radius:999px;font:600 15px var(--ui);text-decoration:none;color:var(--abyss);background:var(--ac);box-shadow:0 0 26px var(--ac-soft);transition:box-shadow .25s var(--ease),transform .25s var(--ease)}
+.btn:hover{color:var(--abyss);box-shadow:0 0 52px 6px var(--ac-soft);transform:translateY(-2px)}
+.tl{font:500 15px var(--ui);color:var(--cream);text-decoration:none;border-bottom:1px solid var(--ac);padding-bottom:2px}
+.tl:hover{color:var(--ac)}
+.herofoot{position:absolute;left:0;right:0;bottom:0}
+.herofoot .wrap{display:flex;justify-content:space-between;align-items:end;gap:20px;padding-bottom:22px}
+.herofoot small{font:400 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
+.hint{display:inline-flex;align-items:center;gap:10px}
+.hint::after{content:"";width:1px;height:34px;background:linear-gradient(var(--ac),transparent);animation:drip 2.2s ease-in-out 3}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* credits as gallery labels */
+.fig{position:relative;margin:0;overflow:hidden;background:var(--navy)}
+.fig img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease),filter .6s}
+.fig:hover img{transform:scale(1.035)}
+.cr{position:absolute;left:0;right:0;bottom:0;margin:0;padding:34px 14px 10px;background:linear-gradient(0deg,rgba(10,12,15,.92),transparent);font:400 12px/1.35 var(--mono);letter-spacing:.04em;color:rgba(245,239,224,.94)}
+.fig.studio::after{content:"";position:absolute;inset:0;background:#14181d;mix-blend-mode:lighten;pointer-events:none}
+.fig.ev img{filter:saturate(.88) contrast(1.03)}
+.track .fig:hover,.track .fig:focus-within{box-shadow:0 0 0 1px var(--ac),0 0 28px var(--ac-soft);transition:box-shadow .6s var(--ease)}
+.cap{font:400 12px/1.5 var(--mono);color:var(--faint);letter-spacing:.04em;margin:10px 0 0}
+
+/* dancer */
+section{padding:clamp(88px,12vw,168px) 0 0}
+.dancer .top{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,6vw,96px);align-items:end}
+.dancer .top p{max-width:52ch}
+.about{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,7vw,120px);margin-top:clamp(56px,8vw,112px);align-items:center}
+.about .fig{aspect-ratio:2/3}
+.lead-only,.follow-only{display:block}
+html[data-role="lead"] .follow-only,html[data-role="follow"] .lead-only{display:none}
+.facts{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.facts li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.facts b{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ac);padding-top:3px}
+.embrace{position:relative;overflow:hidden;margin-top:clamp(72px,10vw,150px);display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:min(86svh,760px)}
+.embrace .fig{height:min(86svh,760px)}
+.embrace .a{clip-path:polygon(0 0,100% 0,92% 100%,0 100%)}
+.embrace .b{clip-path:polygon(8% 0,100% 0,100% 100%,0 100%);margin-left:-4%}
+.embrace .a .cr{padding-right:14%}
+
+.tanda{margin-top:clamp(56px,8vw,110px)}
+.tanda .hd{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:14px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--cream);font:400 20px var(--mono);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.arrows button:hover{background:var(--ac);color:var(--abyss);border-color:var(--ac)}
+.track{display:flex;gap:clamp(12px,1.6vw,22px);overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:18px;scrollbar-width:thin;scrollbar-color:var(--ac) transparent}
+.track .fig{flex:0 0 auto;height:min(72svh,640px);scroll-snap-align:start}
+.track .fig img{height:100%;width:auto}
+/* cortina: the quote in the light through the pines */
+.cortina{position:relative;isolation:isolate;overflow:hidden;padding:clamp(110px,14vw,220px) 0;background:var(--abyss)}
+.cortina>img{position:absolute;inset:0 0 0 16%;z-index:-2;width:84%;height:100%;object-fit:cover;object-position:50% 30%}
+.cortina::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,24,29,.9) 0%,rgba(20,24,29,.62) 38%,transparent 64%)}
+.cortina .wrap>*{max-width:min(44%,560px)}
+.cortina blockquote{margin:0;font:300 italic clamp(32px,4.4vw,68px)/1.06 var(--serif);color:var(--cream);letter-spacing:-.025em;font-variation-settings:"SOFT" 100,"WONK" 1;text-shadow:0 2px 24px rgba(20,24,29,.8)}
+.cortina .magic{color:var(--gold)}
+@supports (animation-timeline:view()){
+  .cortina .magic{background:linear-gradient(100deg,var(--gold) 40%,#fff6d8 50%,var(--gold) 60%) 100% 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;animation:shimmer linear both;animation-timeline:view();animation-range:entry 40% cover 60%}
+  @keyframes shimmer{to{background-position:0 0}}
+}
+.cortina cite{display:block;margin-top:26px;font:500 12px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-style:normal}
+.cortina .cr{background:none;text-align:right;text-shadow:0 1px 8px #000}
+
+/* song openers: full-bleed photograph, slow dolly as you walk deeper into the forest */
+.opener{position:relative;margin:0;height:min(80svh,820px);overflow:hidden;background:var(--pine);isolation:isolate}
+.opener img{width:100%;height:100%;object-fit:cover}
+.opener::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,24,29,.55),transparent 40%,transparent 60%,rgba(20,24,29,.6))}
+.opener .t{position:absolute;z-index:1;left:0;right:0;top:clamp(28px,6vw,72px)}
+.opener .t .eyebrow{color:var(--gold);margin-bottom:12px}
+.opener .t p:last-child{font:300 clamp(36px,5vw,76px)/1 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--cream);margin:0;max-width:12ch;text-shadow:0 2px 20px rgba(20,24,29,.7)}
+.opener .cr{z-index:1;background:none;text-align:right;text-shadow:0 1px 8px #000}
+@supports (animation-timeline:view()){
+  .opener img{animation:dolly linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+  @keyframes dolly{from{transform:scale(1.14) translateY(-3%)}to{transform:scale(1) translateY(3%)}}
+  /* the work opener is uncovered by a mane-like sweep, not a straight cut */
+  .opener.mane img{-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 400' preserveAspectRatio='none'%3E%3Cpath d='M0 0H760C800 40 770 70 815 110S790 170 840 205 805 265 860 300 830 360 880 400H0Z'/%3E%3C/svg%3E") 100% 0/300% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 400' preserveAspectRatio='none'%3E%3Cpath d='M0 0H760C800 40 770 70 815 110S790 170 840 205 805 265 860 300 830 360 880 400H0Z'/%3E%3C/svg%3E") 100% 0/300% 100% no-repeat;-webkit-mask-position:0 0;mask-position:0 0;animation:dolly linear both,manewipe linear both;animation-timeline:view(),view();animation-range:entry 0% exit 100%,entry 10% cover 40%}
+  @keyframes manewipe{from{-webkit-mask-position:100% 0;mask-position:100% 0}}
+}
+.pc{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:inherit;text-decoration:underline dotted rgba(245,239,224,.55);text-underline-offset:3px}
+.pc:hover,.pc:focus-visible{color:var(--ac);text-decoration-color:var(--ac)}
+/* photographer card: one native <dialog>, filled from the PH table in the script */
+.phcard{width:min(420px,calc(100% - 32px));border:1px solid var(--line);border-radius:18px;padding:28px 26px 24px;background:var(--navy);color:var(--text);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 40px var(--ac-soft)}
+.phcard::backdrop{background:rgba(10,12,15,.72);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.phcard h3{font-size:clamp(28px,3vw,36px);line-height:1.05;margin:0 0 12px}
+.phcard .eyebrow{margin:0 0 10px}
+.phcard p{font-size:16px;margin:0 0 14px}
+.phcard .ask{border-left:2px solid var(--ac);padding-left:14px;color:var(--muted)}
+.phcard .ask b{display:block;font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ac);margin-bottom:4px}
+.phcard .links{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px}
+.phcard .x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--cream);font:400 20px var(--ui);cursor:pointer}
+.phcard .x:hover{border-color:var(--ac);color:var(--ac)}
+.phcard{max-height:min(90vh,980px);overflow:auto}
+.phcard.wide{width:min(820px,calc(100% - 32px))}
+.shoot h4{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ac);margin:26px 0 12px}
+.shoot .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}
+.shoot .g button{padding:0;border:0;background:var(--abyss);border-radius:8px;overflow:hidden;cursor:zoom-in;aspect-ratio:2/3}
+.shoot .g img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.shoot .g button:hover img{transform:scale(1.05)}
+.shoot .g button.big{grid-column:1/-1;aspect-ratio:auto;cursor:zoom-out}
+.shoot .g button.big img{height:auto;object-fit:contain;max-height:72vh}
+.rolecap{font:italic 300 clamp(18px,1.4vw + 8px,24px)/1.3 var(--serif);color:var(--cream);margin:14px 0 0}
+
+/* road: the one cream band */
+.road{margin-top:0;padding-bottom:clamp(72px,10vw,140px);background:radial-gradient(90% 60% at 50% 0%,rgba(31,111,235,.18),transparent 70%),var(--abyss)}
+
+
+
+.road .head{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,6vw,96px);align-items:end;margin-bottom:clamp(32px,5vw,64px)}
+.road .head p{margin:0;max-width:50ch}
+.mapbox{border-radius:18px;background:radial-gradient(70% 90% at 50% 40%,rgba(31,111,235,.24),transparent 80%),var(--navy);padding:clamp(10px,2vw,22px);box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 60px rgba(31,111,235,.15)}
+.road-map{display:block;width:100%;height:auto;touch-action:pan-y}
+.mapbox{position:relative}
+.road-map.zoomed{cursor:grab;touch-action:none}.road-map.dragging{cursor:grabbing}
+.road-map .pt[data-city]{cursor:pointer}
+.road-map .pt[data-city]:hover,.road-map .pt[data-city]:focus{stroke:var(--cream);stroke-width:2;outline:none}
+.mapctl{position:absolute;z-index:2;right:16px;top:16px;display:flex;gap:6px}
+.mapctl button{min-width:40px;height:40px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:rgba(20,24,29,.8);color:var(--cream);font:500 15px var(--ui);cursor:pointer}
+.mapctl button:hover{border-color:var(--ac);color:var(--ac)}
+.mappop{position:absolute;z-index:3;width:min(300px,80%);padding:16px 18px;border:1px solid var(--ac);border-radius:16px;background:rgba(20,24,29,.95);box-shadow:0 0 30px var(--ac-soft);color:var(--text);font-size:15px}
+.mappop h4{font:300 26px/1.1 var(--serif);color:var(--cream);margin:0 0 6px}
+.mappop p{margin:0 0 10px}
+.mappop .x{position:absolute;right:8px;top:6px;background:none;border:0;color:var(--cream);font-size:20px;cursor:pointer}
+.road-map .land circle{fill:rgba(255,214,140,.24)}
+.road-map .pts{animation:twinkle 1.6s var(--ease) both}
+@keyframes twinkle{0%{opacity:0}60%{opacity:1;filter:drop-shadow(0 0 6px var(--ac))}100%{opacity:1}}
+.road-map .arc{fill:none;stroke:var(--teal);stroke-width:1.3;stroke-linecap:round;vector-effect:non-scaling-stroke;transition:opacity .5s var(--ease),stroke-width .5s}
+html[data-role="follow"] .road-map .arc{stroke:var(--gold)}
+.road-map .lbl{font:500 22px var(--mono);letter-spacing:.04em;fill:rgba(245,239,224,.9);paint-order:stroke;stroke:#1b2027;stroke-width:6px;stroke-linejoin:round}
+.road-map .pt{fill:var(--teal);stroke:rgba(20,24,29,.8);stroke-width:1;transition:opacity .5s var(--ease)}
+html[data-role="follow"] .road-map .pt{fill:var(--gold)}
+
+.years{display:flex;gap:10px;overflow-x:auto;padding:22px 2px 8px;scrollbar-width:thin}
+.ychip{flex:0 0 auto;text-align:left;font:inherit;color:var(--cream);background:transparent;border:1px solid var(--line);border-radius:16px;padding:12px 18px;cursor:pointer;transition:background .25s,color .25s}
+.ychip b{display:block;font:300 30px/1 var(--serif)}
+.ychip em{display:block;margin-top:5px;font:400 12px var(--mono);font-style:normal;white-space:nowrap;opacity:.8}
+.ychip:hover{border-color:var(--ac)}
+.ychip[aria-pressed="true"]{background:var(--ac);color:var(--abyss);border-color:var(--ac)}
+.readout{font:400 clamp(18px,1vw + 12px,24px)/1.4 var(--serif);color:var(--cream);margin:16px 0 0;min-height:3.2em;max-width:70ch}
+.yearlist{list-style:none;margin:10px 0 0;padding:0;font:400 13px/1.6 var(--mono);color:var(--muted)}
+.yearlist li{padding:4px 0}
+.js .yearlist{display:none}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,28px);margin-top:clamp(28px,4vw,56px);max-width:900px}
+.stat b{display:block;font:300 clamp(52px,8vw,120px)/.9 var(--serif);letter-spacing:-.04em;color:var(--cream);font-variant-numeric:lining-nums tabular-nums}
+.stat span{display:block;margin-top:10px;font:500 13px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+/* mundo tango */
+.mt{position:relative;margin-top:0;padding:clamp(96px,14vw,200px) 0;isolation:isolate;overflow:hidden}
+.mt .bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.mt::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,24,29,.94) 0%,rgba(20,24,29,.7) 45%,rgba(20,24,29,.35) 100%),radial-gradient(60vmax 40vmax at 90% 100%,rgba(169,123,255,.3),transparent 70%)}
+.mt .in{max-width:760px}
+.mt h2{font-size:clamp(44px,7vw,112px);margin-bottom:28px}
+.mt p{max-width:52ch}
+.mt .tl{font-size:17px}
+.mt{--ac:var(--purple)}
+.mt .eyebrow{color:var(--purple)}
+.mt .cr{position:absolute;left:auto;right:0;bottom:0;padding:14px 18px;background:none;text-shadow:0 1px 8px #000}
+
+/* audience: tango / tech / curious. No choice yet = the tango page. */
+main{display:flex;flex-direction:column}
+html.js:not([data-aud]) main>:not(.hero),html.js:not([data-aud]) footer,html.js:not([data-aud]) .hero .cta,html.js:not([data-aud]) .hero .say,html.js:not([data-aud]) .herofoot .hint,html.js:not([data-aud]) .nav nav,html.js:not([data-aud]) .dial{display:none}
+.pl,.tech-only{display:none}
+html[data-aud="tech"] .tg,html[data-aud="curious"] .tg,html[data-aud="tech"] .not-tech{display:none}
+html[data-aud="tech"] .pl,html[data-aud="curious"] .pl{display:inline}
+html[data-aud="tech"] p.pl,html[data-aud="curious"] p.pl,html[data-aud="tech"] h2.pl,html[data-aud="curious"] h2.pl{display:block}
+html[data-aud="tech"] .tech-only{display:block}
+html[data-aud="tech"] .nav-work{order:-1}html[data-aud="tech"] #work{order:1}html[data-aud="tech"] #dancer{order:2}html[data-aud="tech"] .o-road,html[data-aud="tech"] #road{order:3}
+html[data-aud="tech"] #mundo-tango{order:4}html[data-aud="tech"] #interviews{order:5}html[data-aud="tech"] .cortina{order:6}html[data-aud="tech"] #close{order:7}
+.pick{margin:0 0 28px;padding:16px 18px 18px;border:1px solid rgba(245,239,224,.18);border-radius:18px;background:rgba(20,24,29,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);max-width:520px}
+.pick p{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--cream);margin:0 0 12px}
+.pick .opts{display:flex;flex-wrap:wrap;gap:8px}
+.pick button{font:500 15px var(--ui);color:var(--cream);background:rgba(245,239,224,.06);border:1px solid rgba(245,239,224,.24);border-radius:999px;padding:11px 18px;cursor:pointer;transition:background .3s,border-color .3s,color .3s,box-shadow .3s}
+.pick button:hover{border-color:var(--ac);color:var(--ac)}
+.pick button[aria-pressed="true"]{background:var(--ac);border-color:var(--ac);color:var(--abyss);box-shadow:0 0 24px var(--ac-soft)}
+html:not([data-aud]) .pick{animation:beckon 2.6s var(--ease) 2.2s 2 both}
+@keyframes beckon{50%{box-shadow:0 0 0 1px var(--gold),0 0 36px rgba(255,207,92,.35)}}
+.bridge{border-left:2px solid var(--ac);padding-left:20px;margin:8px 0 22px}
+.jobs-wrap h3{font-size:clamp(28px,3vw,40px);margin:40px 0 8px}
+.jobs{list-style:none;margin:0;padding:0}
+.jobs>li{display:grid;grid-template-columns:140px 1fr;gap:6px 28px;padding:24px 0;border-top:1px solid var(--line)}
+.when{font:500 12px/1.6 var(--mono);color:var(--ac);letter-spacing:.06em;margin:6px 0 0}
+.co{font:300 clamp(24px,2.6vw,34px)/1.05 var(--serif);color:var(--cream);margin:0 0 4px;letter-spacing:-.02em}
+.rl{font:500 14px var(--ui);color:var(--muted);margin:0 0 10px}
+.jobs ul{margin:0;padding-left:1.1em;max-width:62ch;font-size:16px}
+.jobs ul li{padding:0 0 6px}
+@media (max-width:860px){.jobs>li{grid-template-columns:1fr}}
+.tl-h{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ac);margin:26px 0 12px}
+.tl-years{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+.tl-years li{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:10px 0 10px 18px;position:relative;font-size:16px}
+.tl-years li::before{content:"";position:absolute;left:-5px;top:17px;width:9px;height:9px;border-radius:50%;background:var(--ac);box-shadow:0 0 10px var(--ac-soft)}
+.tl-years b{font:500 13px var(--mono);color:var(--cream)}
+.hire-form{display:grid;gap:14px;margin-top:34px;padding:24px;border:1px solid var(--line);border-radius:18px;background:rgba(20,24,29,.45);max-width:640px}
+.hire-form h3{font-size:clamp(24px,2.4vw,32px);margin:0 0 4px}
+.hire-form label{display:grid;gap:6px;font:500 13px var(--ui);color:var(--muted)}
+.hire-form input,.hire-form textarea{font:400 16px var(--ui);color:var(--cream);background:var(--abyss);border:1px solid var(--line);border-radius:10px;padding:11px 12px}
+.hire-form input:focus,.hire-form textarea:focus{outline:2px solid var(--ac);outline-offset:1px;border-color:transparent}
+.hire-form .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hire-form fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hire-form legend{font:500 13px var(--ui);color:var(--muted);margin-bottom:6px;width:100%}
+.hire-form .chip{display:inline-flex;flex-direction:row;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--cream);cursor:pointer}
+.hire-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.hire-form{position:relative}
+.hire-form .btn{justify-self:start;border:0;cursor:pointer}
+@media (max-width:620px){.hire-form .row2{grid-template-columns:1fr}}
+/* interviews */
+.interviews{padding-bottom:clamp(72px,10vw,140px)}
+.interviews h2{margin-bottom:clamp(28px,4vw,48px)}
+.ivs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(14px,2vw,24px)}
+.iv{border:1px solid var(--line);border-radius:18px;padding:24px 22px;background:linear-gradient(160deg,rgba(31,111,235,.12),transparent 60%),var(--navy);display:flex;flex-direction:column;gap:12px;transition:border-color .4s var(--ease),box-shadow .4s var(--ease)}
+.iv:hover{border-color:var(--ac);box-shadow:0 0 30px var(--ac-soft)}
+.iv h3{font-size:clamp(24px,2.2vw,32px);line-height:1.1}
+.iv p{margin:0;font-size:16px}
+.iv .eyebrow{margin:0;font-size:12px}
+.iv .with{color:var(--muted);font-size:15px}
+.iv .tl{margin-top:auto;align-self:flex-start}
+/* the work: what I do, in words, not numbers */
+.work{background:var(--navy);padding:0 0 clamp(72px,10vw,140px);margin-top:0;border-bottom:1px solid var(--line)}
+.work .grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,7vw,120px);align-items:start;padding-top:clamp(64px,9vw,128px)}
+.work .sum{font:400 clamp(22px,1.8vw + 8px,32px)/1.4 var(--serif);color:var(--cream);max-width:30ch;margin:0 0 28px;font-variation-settings:"SOFT" 100}
+.work .body p{max-width:56ch}
+.now{border-left:2px solid var(--ac);padding:4px 0 4px 20px;margin:32px 0}
+.now b{display:block;font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ac);margin-bottom:8px}
+.before{font:400 13px/1.7 var(--mono);color:var(--muted);margin:0 0 14px}
+.hire{font:400 14px/1.7 var(--mono);color:var(--muted);margin:0}
+.hire a{color:var(--cream)}
+
+/* close */
+.close{padding-bottom:clamp(72px,10vw,140px)}
+.dancer{padding-bottom:clamp(88px,12vw,168px)}
+.close .grid{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,6vw,96px);align-items:center}
+.close .fig{aspect-ratio:3/4;border-radius:2px}
+.close h2{font-size:clamp(52px,8.6vw,150px);line-height:.9;margin-bottom:32px;max-width:7em}
+.close h2 em{color:var(--ac)}
+.close .links{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:34px}
+footer{padding:26px 0 52px;border-top:1px solid var(--line);color:var(--faint);font-size:13px}
+footer .r{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+
+/* scroll-driven embrace: the two portraits slide together as you scroll (CSS only; static where unsupported) */
+@supports (animation-timeline:view()){
+  @media (min-width:861px){
+  .embrace .a{animation:inL linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+  .embrace .b{animation:inR linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+  @keyframes inL{from{transform:translateX(-9vw)}to{transform:none}}
+  @keyframes inR{from{transform:translateX(9vw)}to{transform:none}}
+  }
+}
+/* role switch, a cabeceo: a diagonal band of sunlight sweeps from the button and the new role develops behind it */
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){-webkit-mask:linear-gradient(115deg,transparent 40%,rgba(0,0,0,.6) 50%,#000 60%) 0 0/300% 100% no-repeat;mask:linear-gradient(115deg,transparent 40%,rgba(0,0,0,.6) 50%,#000 60%) 0 0/300% 100% no-repeat;animation:sunwipe .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes sunwipe{from{-webkit-mask-position:0 0;mask-position:0 0}to{-webkit-mask-position:100% 0;mask-position:100% 0}}
+.feather{position:fixed;z-index:60;width:28px;height:56px;pointer-events:none;animation:fall 1.6s cubic-bezier(.3,.1,.3,1) both}
+@keyframes fall{0%{transform:translate(0,0) rotate(-20deg);opacity:0}15%{opacity:1}35%{transform:translate(-40px,22vh) rotate(18deg)}65%{transform:translate(10px,44vh) rotate(-14deg)}100%{transform:translate(-30px,64vh) rotate(10deg);opacity:0}}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ac);color:var(--abyss);padding:10px 16px;border-radius:999px;font:600 14px var(--ui);text-decoration:none}
+.skip:focus{top:12px}
+@media print{:root{--text:#111;--cream:#111;--muted:#333;--faint:#444;--ac:#111}body{background:#fff}.nav,.draft,.hint,.role,.rlab,.arrows,.hero::after{display:none}.hero .bg{position:static;height:auto;filter:none}h1,h2,h3{color:#111!important}.road,.work,.mt,.cortina{background:#fff!important;color:#111}.mapbox{background:#fff}.track{display:block}.track .fig{display:inline-block;height:2in}.dust,.sun,.opener{display:none}}
+
+@media (max-width:860px){
+  .dancer .top,.about,.road .head,.work .grid{grid-template-columns:1fr}
+  .hero .copy{max-width:none}
+  .hero>.wrap{justify-content:flex-start}
+  .hero::after,html[data-role="follow"] .hero::after{background:linear-gradient(0deg,rgba(20,24,29,.96) 0%,rgba(20,24,29,.9) 52%,rgba(20,24,29,.35) 64%,transparent 72%)}
+  .hero .bg{object-position:50% 20%}
+  .cr-d{display:none}.cr-m{display:inline}
+  .hero .eyebrow{display:inline-block;background:rgba(20,24,29,.78);padding:6px 10px;border-radius:8px;margin-left:-10px}  /* reads over the cream blazer */
+  .opener{height:62svh}
+  .dial{display:none}
+  .cortina{text-align:center}
+  .cortina>img{inset:0;width:100%}
+  .cortina .wrap>*{max-width:none}
+  .cortina blockquote{margin:0 auto;max-width:16ch}
+  .cortina::before{background:rgba(20,24,29,.62)}
+  .about .fig{aspect-ratio:3/4;max-width:420px}
+  .embrace{grid-template-columns:1fr;min-height:0}
+  .embrace .fig{height:62svh}
+  .embrace .a,.embrace .b{clip-path:none;margin:0}
+  .hero{align-items:flex-end}
+  .hero>.wrap{padding-bottom:104px;padding-top:0}
+  .track .fig{height:min(62svh,480px)}
+  .close .grid{grid-template-columns:1fr}.close .fig{max-width:360px}
+  .embrace .b{margin-left:0}
+  .herofoot .hint{display:none}
+  .nav .wrap>nav{order:3;flex:0 0 100%;min-width:0}
+  .nav ul{flex-wrap:nowrap;overflow-x:auto;gap:0 22px}
+  .nav ul a{display:inline-block;padding:10px 0}
+  html{scroll-padding-top:112px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ===== PROFESSIONAL THEME: "Ink & Paper" (2026-11-12) =====
+   Calm and editorial: warm charcoal + paper, one brass accent, no glow, no dust, quiet motion.
+   Everything is token-driven so the Ocholuz Pro Resume site template can swap the tokens (--abyss, --paper, --ac) and nothing else.
+   The earlier Neon Nights / golden-hour look is in git history (commit before this one). */
+:root{--paper:#f6f3ec;--paper2:#ece7dc;--ink:#14181d;--ac-paper:#7a5c28;
+  --ui:Figtree,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--mono:var(--ui)}
+body{background:var(--abyss)}
+.paper{--abyss:var(--paper);--navy:var(--paper2);--navy2:var(--paper2);--cream:var(--ink);--text:rgba(20,24,29,.88);--muted:rgba(20,24,29,.74);--faint:rgba(20,24,29,.64);--line:rgba(20,24,29,.16);--ac:var(--ac-paper);--ac-soft:rgba(122,92,40,.2);background:var(--paper);color:var(--text)}
+.paper .fig{background:var(--paper2)}
+/* type: steady serif, no wonk, labels in the text face */
+h1,h2,h3{font-weight:400;font-variation-settings:"SOFT" 0,"WONK" 0;letter-spacing:-.02em;word-spacing:0}
+h1{font-size:clamp(46px,6.2vw,100px);line-height:1;max-width:9em}
+h2{font-size:clamp(34px,4.4vw,68px);line-height:1.04}
+.mt h2{font-size:clamp(34px,4.6vw,72px)}.close h2{font-size:clamp(40px,5.8vw,92px);line-height:1}
+h1 em,h2 em{font-weight:400}
+.eyebrow,.nav ul a,.rlab,.role button,.facts b,.tl-h,.shoot h4,.phcard .ask b,.now b,.pick p,.cortina cite,.stat span,.herofoot small,.draft{font-family:var(--ui);font-weight:600;letter-spacing:.1em}
+.eyebrow{font-size:13px}
+.facts b{letter-spacing:.1em}
+.stat b,.ychip b{font-weight:400}
+.opener{--cream:#f5efe0;--text:rgba(245,239,224,.88);--ac:#d9b47a}
+.eyebrow,.nav ul a,.rlab,.role button,.facts b,.tl-h,.shoot h4,.phcard .ask b,.now b,.pick p,.cortina cite,.stat span,.herofoot small,.draft,.cr,.cap{}
+@media (max-width:860px){.hero{min-height:max(100svh - 90px,920px)}.hero .bg{object-position:50% 0}}
+.sun,.dust,.feather{display:none!important}
+.draft{background:var(--ink);color:rgba(245,239,224,.72);border-bottom:1px solid rgba(245,239,224,.12);font-weight:500;letter-spacing:.14em;padding:6px 16px}
+/* nav */
+.nav{background:rgba(20,24,29,.94)}
+.mark{font:400 22px/1 var(--serif);font-style:normal;letter-spacing:-.01em}
+.dial i{box-shadow:none!important}
+/* hero: even daylight, no veil, no glow */
+.hero::before{display:none}
+.hero .eyebrow,.hero .say,.hero h1{text-shadow:none}
+h1 em{color:var(--cream);font-style:italic;text-shadow:none;animation:none}
+.hero::after,html[data-role="follow"] .hero::after{background:linear-gradient(90deg,rgba(20,24,29,.82) 0%,rgba(20,24,29,.46) 36%,transparent 60%),linear-gradient(0deg,rgba(20,24,29,.5) 0%,transparent 22%)}
+.say{font-weight:400}
+.hint::after{animation:none;opacity:.6}
+/* controls: solid, square-ish, no glow */
+.btn{border-radius:6px;padding:14px 24px;box-shadow:none;font-weight:600}
+.btn:hover{box-shadow:none;transform:none;background:var(--cream);color:var(--abyss)}
+.paper .btn:hover{background:#000;color:var(--paper)}
+.pick{border-radius:12px;background:rgba(20,24,29,.62)}
+.pick button{border-radius:8px}
+.pick button[aria-pressed="true"],.role button[aria-pressed="true"]{box-shadow:none;color:var(--ink)}
+html:not([data-aud]) .pick{animation:none}
+.role{border-radius:10px}.role button{border-radius:7px}
+.tl{font-weight:600;border-bottom-width:1px}
+.arrows button,.mapctl button,.phcard .x{border-radius:8px}
+.ychip{border-radius:10px}
+/* surfaces: hairline + soft shadow instead of glow */
+.iv,.phcard,.hire-form,.mappop,.mapbox{border-radius:12px}
+.iv{background:var(--paper2);border:1px solid var(--line);box-shadow:0 1px 2px rgba(20,24,29,.06)}
+.iv:hover{border-color:var(--ac);box-shadow:0 8px 24px rgba(20,24,29,.1)}
+.phcard{box-shadow:0 24px 70px rgba(0,0,0,.5)}
+.mappop{box-shadow:0 12px 36px rgba(0,0,0,.5)}
+.mapbox{background:var(--navy);box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.road{background:var(--abyss)}
+.track .fig:hover,.track .fig:focus-within{box-shadow:none}
+.tl-years li::before{box-shadow:none}
+.hire-form{background:var(--paper2)}
+.hire-form input,.hire-form textarea{background:#fff;color:var(--ink);border-radius:8px}
+.hire-form .chip{border-radius:8px;color:var(--ink)}
+.hire-form label,.hire-form legend{color:var(--muted)}
+.hire-form .btn{background:var(--ink);color:var(--paper)}
+.hire-form .btn:hover{background:#000;color:var(--paper)}
+/* map: brass line work on ink */
+.road-map .pts{animation:none}
+.road-map .arc{stroke-width:1.2}
+html[data-role="follow"] .road-map .arc{stroke:var(--teal)}
+html[data-role="follow"] .road-map .pt{fill:var(--teal)}
+/* quote + openers: plain light, no shimmer, no mane wipe */
+.cortina .magic{color:var(--ac);background:none;-webkit-background-clip:border-box;background-clip:border-box;animation:none}
+.cortina blockquote{font-weight:300;font-variation-settings:"SOFT" 0,"WONK" 0;text-shadow:none}
+.opener .t p:last-child{font-weight:400;font-variation-settings:"SOFT" 0,"WONK" 0;text-shadow:none}
+.opener .t .eyebrow{color:var(--cream)}
+@supports (animation-timeline:view()){.opener.mane img{-webkit-mask:none;mask:none;animation:dolly linear both;animation-timeline:view()}}
+.mt::before{background:linear-gradient(90deg,rgba(20,24,29,.92) 0%,rgba(20,24,29,.66) 45%,rgba(20,24,29,.3) 100%)}
+.work{border-bottom:0}
+.work .sum{font-variation-settings:"SOFT" 0}
+.stat b,.readout,.rolecap{font-variation-settings:"SOFT" 0,"WONK" 0}
+.close .links a{font-weight:600}
+footer{background:var(--ink);color:rgba(245,239,224,.62)}
+::view-transition-new(root){animation:none;-webkit-mask:none;mask:none}
+@media (max-width:860px){.hero::after,html[data-role="follow"] .hero::after{background:linear-gradient(0deg,rgba(20,24,29,.95) 0%,rgba(20,24,29,.88) 52%,rgba(20,24,29,.3) 64%,transparent 72%)}}
+
+/* ===== MAGIC PASS (2026-11-12): refined, quiet, one moment per section. All motion off under reduced-motion; nothing hides if JS is off. ===== */
+:root{--glint:#fff1d0}
+.paper{--glint:#a97a2a}
+.nav::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--ac);transform:scaleX(0);transform-origin:0 50%;pointer-events:none}
+@supports (animation-timeline:scroll()){.nav::after{animation:prog linear both;animation-timeline:scroll(root block)}@keyframes prog{to{transform:scaleX(1)}}}
+@supports (animation-timeline:view()){
+  .hero .bg{scale:1.05;animation:settle 2.4s var(--ease) both,heropar linear both;animation-timeline:auto,view();animation-range:normal,exit 0% exit 100%}
+  @keyframes heropar{to{translate:0 3%}}
+  .opener .t{animation:titlein linear both;animation-timeline:view();animation-range:entry 10% entry 70%}
+  @keyframes titlein{from{opacity:0;transform:translateY(18px);letter-spacing:.06em}to{opacity:1;transform:none}}
+}
+.stage{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity .8s var(--ease);background:radial-gradient(480px circle at var(--mx,70%) var(--my,40%),rgba(255,226,170,.14),transparent 62%);mix-blend-mode:screen}
+.hero h1 em.glint{animation-delay:1.5s;animation-duration:2.6s}
+.hero:hover .stage{opacity:1}
+html.mg-on .mg{opacity:0;transform:translateY(20px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+html.mg-on .mg.mg-in{opacity:1;transform:none}
+em.glint{background:linear-gradient(100deg,var(--ac) 0 40%,var(--glint) 50%,var(--ac) 60% 100%) 100% 0/300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:glint 2.2s var(--ease) .3s both}
+@keyframes glint{to{background-position:0 0}}
+@media (hover:hover){
+  .fig::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,244,220,.26) 50%,transparent 62%);transform:translateX(-120%);transition:transform 1.2s var(--ease)}
+  .fig:hover::before{transform:translateX(120%)}
+  .iv{position:relative;overflow:hidden}
+  .iv::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .5s var(--ease);background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(122,92,40,.16),transparent 70%)}
+  .iv:hover::before{opacity:1}
+}
+html[data-song="4"] .dial i{animation:ripple .9s var(--ease) both}
+html[data-song="4"] .dial i:nth-child(2){animation-delay:.12s}html[data-song="4"] .dial i:nth-child(3){animation-delay:.24s}html[data-song="4"] .dial i:nth-child(4){animation-delay:.36s}
+@keyframes ripple{40%{transform:scale(1.7)}}
+</style>
+</head>
+<body>
+<a data-edit="t001" class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="mark" href="#top">Scott Boddye</a>
+    <nav aria-label="Main"><ul>
+      <li><a data-edit="t002" href="#dancer">Dancer</a></li>
+      <li><a data-edit="t003" href="#road">The road</a></li>
+      <li><a data-edit="t004" href="#mundo-tango">Mundo Tango</a></li>
+      <li><a data-edit="t005i" href="#interviews">Interviews</a></li>
+      <li class="nav-work"><a data-edit="t005" href="#work">Work</a></li>
+      <li><a data-edit="t006" href="#close">Contact</a></li>
+    </ul></nav><span class="dial" aria-hidden="true" title="Four songs in this tanda"><i></i><i></i><i></i><i></i></span>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+  <picture>
+    <source media="(max-aspect-ratio: 4/5)" srcset="img/ap-hero-p-828.webp 828w, img/ap-hero-p-1333.webp 1333w" sizes="100vw" width="828" height="1243">
+    <img class="bg" src="img/studio-seated.webp" srcset="img/studio-seated-1200.webp 1200w, img/studio-seated.webp 2400w" sizes="100vw" width="2400" height="1600" fetchpriority="high" alt="Portrait of Scott Boddye: blue hair, rings and turquoise bracelets, looking straight at the camera">
+  </picture>
+  <div class="wrap"><div class="copy">
+    <p data-edit="t007" class="eyebrow"><span class="tg">Tango dancer &middot; Mundo Tango founder &middot; Information Technology Leader</span><span class="pl">IT Operations Manager at IntusCare &middot; Founder of Mundo Tango &middot; Tango dancer</span></p>
+    <h1><span class="sr">Scott Boddye. </span>Saying <em>yes</em> to the universe.</h1>
+    <p data-edit="t008" class="say lead-only tg">Tonight I lead. I find the space, keep you safe, and let the music do the rest.</p>
+    <p data-edit="t009p" class="say pl">I keep technology running for teams that work from everywhere, I built Mundo Tango, and I dance my way around the world.</p>
+    <p data-edit="t009" class="say follow-only tg">Tonight I follow. I listen first, then answer every step, barefoot or in heels.</p>
+    <div class="pick" role="group" aria-labelledby="pick-l"><p id="pick-l" data-edit="tpk">Who&rsquo;s visiting?</p><div class="opts">
+      <button type="button" data-aud="tango" aria-pressed="false" data-edit="tpk1">Tango dancer</button>
+      <button type="button" data-aud="tech" aria-pressed="false" data-edit="tpk2">Tech &amp; IT</button>
+      <button type="button" data-aud="curious" aria-pressed="false" data-edit="tpk3">Just curious</button>
+    </div></div>
+    <div class="cta">
+      <a data-edit="t010" class="btn" href="https://www.mundotango.life/tango_nomad" target="_blank" rel="noopener">Tell me where you&rsquo;re dancing &rarr;</a>
+    </div>
+  </div></div>
+  <div class="herofoot"><div class="wrap">
+    <small class="cr-d">Photo: <button type="button" class="pc" data-ph="piola">Gustavo Piola &middot; Buenos Aires 2024</button></small><small class="cr-m">Photo: <button type="button" class="pc" data-ph="parotidis">Alexandros Parotidis &middot; Kolašin 2025</button></small>
+    <small class="hint">Scroll</small>
+  </div></div>
+</section>
+
+<section class="paper dancer song" id="dancer" data-song="1">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <p data-edit="t012" class="eyebrow"><span class="tg">First song &middot; The dancer</span><span class="pl">About me</span></p>
+        <h2 data-edit="t013">I learned to lead by <em>learning to follow.</em></h2>
+      </div>
+      <div>
+        <p data-edit="t014" class="tg">2007, Arizona State, a teacher named Daniela Borgialli, and I was hooked from the first class. Since then I have organized a marathon, milongas and practicas, DJed, and lived in Phoenix, New York, San Francisco, and now the world.</p>
+        <p data-edit="t014p" class="pl">I took my first tango (<button type="button" class="pc tango-q">what is tango?</button>) class at Arizona State in 2007, with a teacher named Daniela Borgialli, and was hooked. Since then I have organized dance events, played the music as a DJ, and lived in Phoenix, New York, San Francisco, and now the world.</p>
+        <p data-edit="t015">I started as a leader. When I lead, my job is to keep you safe, supported and inspired, and to make the music together. Tell me what you want with your movement, and I will answer with mine.</p>
+        <div class="tech-only bridge">
+          <p class="eyebrow" data-edit="tbr-e">What tango taught me about work</p>
+          <p data-edit="tbr1">Leading taught me to give a clear, kind invitation and then adapt to my partner in real time. That is how I roll out change: a clear plan, and constant listening.</p>
+          <p data-edit="tbr2">Following taught me to read a room and respond without ego. That is how I show up for people when something breaks on their worst day.</p>
+          <p data-edit="tbr3">Organizing marathons and milongas taught me venues, vendors, budgets and a hundred moving parts at once, and DJing taught me to read the energy of a room. Living as a nomad made me the remote-first operator that distributed teams need.</p>
+        </div>
+        <p data-edit="t015b">Then I fell in love with following. In my perfect world everyone would dance both roles, because it creates so much empathy and understanding. Dancing in heels made a real difference in what I can give as a follower, and I lead in heels too, because I don&rsquo;t want to limit myself to one role or the other.</p>
+      </div>
+    </div>
+
+    <div class="about">
+      <div>
+        <figure class="fig lead-only"><img src="img/ap-lead.webp" width="800" height="1201" alt="Sunlit forest: Scott in a cream blazer holds a chestnut horse by the bridle, head bowed toward it" loading="lazy"><figcaption class="cr"><button type="button" class="pc" data-ph="parotidis" data-edit="t016">Alexandros Parotidis &middot; Kolašin 2025</button></figcaption></figure>
+        <figure class="fig follow-only"><img src="img/ap-follow.webp" width="800" height="1201" alt="Scott looks straight into the camera over a white horse&rsquo;s long mane" loading="lazy"><figcaption class="cr"><button type="button" class="pc" data-ph="parotidis" data-edit="t017">Alexandros Parotidis &middot; Kolašin 2025</button></figcaption></figure>
+        <p data-edit="t016b" class="rolecap lead-only">A good lead is a quiet invitation.</p>
+        <p data-edit="t017b" class="rolecap follow-only">A good follow is a deep listen.</p>
+      </div>
+      <div>
+        <p data-edit="t018" class="eyebrow lead-only">I lead</p>
+        <p data-edit="t019" class="eyebrow follow-only">I follow</p>
+        <p data-edit="t020" class="lead-only" style="font:300 clamp(24px,2.4vw,38px)/1.2 var(--serif);color:var(--cream);max-width:24ch">I make the embrace safe to enter. Then I listen.</p>
+        <p data-edit="t021" class="follow-only" style="font:300 clamp(24px,2.4vw,38px)/1.2 var(--serif);color:var(--cream);max-width:24ch">I listen first. Then I answer, in heels or barefoot.</p>
+        <ul class="facts">
+          <li><b>Since</b><span>2007, Arizona State University</span></li>
+          <li><b>Both roles</b><span>Leader first, follower since my San Francisco years</span></li>
+          <li><b>Nomad</b><span>Two carry-ons since July 2021</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="embrace" aria-label="An embrace, two photographs meeting at a seam">
+      <figure class="fig ev a"><img src="img/ev-embrace-a.webp" width="820" height="1143" alt="Scott laughing, eyes closed, in a close embrace on a marathon floor, maroon jacket and blue hair" loading="lazy"><figcaption class="cr"><button type="button" class="pc" data-ph="kim" data-edit="t022">Joonhyun Kim &middot; Busan Tango Marathon 2024</button></figcaption></figure>
+      <figure class="fig ev b"><img src="img/ev-embrace-b.webp" width="820" height="1221" alt="A close embrace under pink and violet light, Scott in a patterned shirt" loading="lazy"><figcaption class="cr"><button type="button" class="pc" data-ph="cardoso">Rui Cardoso Tango Photography &middot; SCTC 2026</button></figcaption></figure>
+    </div>
+
+  </div>
+</section>
+
+<figure class="opener o-road">
+  <img src="img/ap-road.webp" width="1600" height="1067" alt="" loading="lazy" style="object-position:60% 50%">
+  <div class="t" aria-hidden="true"><div class="wrap"><p class="eyebrow"><span class="tg">Second song</span><span class="pl">Part two</span></p><p>The road</p></div></div>
+  <small class="cr"><button type="button" class="pc" data-ph="parotidis">Alexandros Parotidis &middot; Kolašin 2025</button></small>
+</figure>
+<section class="road song" id="road" data-song="2">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p data-edit="t030" class="eyebrow"><span class="tg">Second song &middot; The road</span><span class="pl">Travel</span></p>
+        <h2 data-edit="t031">Two carry&#8209;ons. Twenty&#8209;seven countries.</h2>
+      </div>
+      <p data-edit="t032">In July 2021 I let go of nearly everything I owned. Every item I carry has to be a “yes, absolutely,” because it means something else leaves. I pick cities for tango events, for friends who say come visit, or just for the fun of it. Buenos Aires is my favorite, for the tango and for the city. After it come (in no particular order) Berlin, Rome, Napoli, Turin, Athens, Belgrade, Paris, Istanbul, Seoul, and so many more.</p>
+    </div>
+    <div class="mapbox">
+      <div class="mapctl" aria-label="Map zoom"><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="out" aria-label="Zoom out">&minus;</button><button type="button" data-z="reset" aria-label="Show the whole world">World</button></div>
+      <div class="mappop" id="mappop" hidden role="dialog" aria-live="polite"></div>
+      <div id="mapslot" data-src="road-map.html"><!--MAP:START-->
+
+<!--MAP:END--></div>
+    </div>
+    <div class="years" role="group" aria-label="Choose a year">
+      <!--YEARS:START-->
+<button class="ychip" type="button" data-year="2021" aria-pressed="false"><b>2021</b><em>10 countries &middot; 23 cities</em></button>
+<button class="ychip" type="button" data-year="2022" aria-pressed="false"><b>2022</b><em>14 countries &middot; 27 cities</em></button>
+<button class="ychip" type="button" data-year="2023" aria-pressed="false"><b>2023</b><em>12 countries &middot; 22 cities</em></button>
+<button class="ychip" type="button" data-year="2024" aria-pressed="false"><b>2024</b><em>5 countries &middot; 9 cities</em></button>
+<button class="ychip" type="button" data-year="2025" aria-pressed="false"><b>2025</b><em>11 countries &middot; 21 cities</em></button>
+<button class="ychip" type="button" data-year="2026" aria-pressed="false"><b>2026</b><em>4 countries &middot; 5 cities</em></button>
+<!--YEARS:END-->
+    </div>
+    <p data-edit="t033" class="readout" id="readout">Choose a year to see its moves.</p>
+    <ul class="yearlist">
+      <!--YEARLIST:START-->
+<li data-noedit data-year="2021"><b>2021</b> United States, Netherlands, Belgium, France, Mexico, Germany, Italy, Lithuania, Sweden, Poland</li>
+<li data-noedit data-year="2022"><b>2022</b> Poland, Ukraine, Argentina, Brazil, United States, Turkey, Serbia, United Kingdom, Italy, France, Belgium, Croatia, Portugal, Spain</li>
+<li data-noedit data-year="2023"><b>2023</b> Argentina, Peru, Uruguay, France, Italy, Turkey, Croatia, Montenegro, Albania, Greece, Poland, United States</li>
+<li data-noedit data-year="2024"><b>2024</b> Argentina, United States, Indonesia, Cambodia, South Korea</li>
+<li data-noedit data-year="2025"><b>2025</b> Argentina, Italy, Spain, France, Turkey, Serbia, Croatia, Montenegro, Albania, Greece, United States</li>
+<li data-noedit data-year="2026"><b>2026</b> United States, Germany, Spain, Argentina</li>
+<!--YEARLIST:END-->
+    </ul>
+    <div class="stats"><!--STATS:START-->
+<div class="stat"><b data-noedit>27</b><span data-edit="stat-countries">countries since 2021</span></div><div class="stat"><b data-noedit>77</b><span data-edit="stat-cities">cities since 2021</span></div><div class="stat"><b data-noedit>550+</b><span data-edit="stat-milongas">milongas, marathons and festivals since 2008</span></div>
+<!--STATS:END--></div>
+  </div>
+</section>
+
+<section class="mt song" id="mundo-tango" data-song="3">
+  <img class="bg" src="img/ev-ballroom.webp" width="1600" height="1067" alt="" loading="lazy">
+  <div class="wrap">
+    <div class="in">
+      <p data-edit="t034" class="eyebrow"><span class="tg">Third song &middot; Mundo Tango</span><span class="pl">Mundo Tango, my company</span></p>
+      <h2 data-edit="t035">I&rsquo;m building the door <em>I&nbsp;kept looking for.</em></h2>
+      <p data-edit="t036" class="tg">Everywhere I landed, I found tonight&rsquo;s milonga by luck. So I&rsquo;m building Mundo Tango: the global tango community, city by city, with Mr Blue, an AI companion that helps dancers find their way.</p>
+      <p data-edit="t036p" class="pl">Everywhere I landed, finding where people were dancing that night came down to luck. So I&rsquo;m building Mundo Tango: one place for the world&rsquo;s tango community, city by city, with Mr Blue, an AI guide that helps dancers find their way. It&rsquo;s early, and I&rsquo;d love your ideas.</p>
+      <p><a data-edit="t037" class="tl" href="https://www.mundotango.life">Meet Mundo Tango &rarr;</a></p>
+    </div>
+  </div>
+  <small class="cr"><button type="button" class="pc" data-ph="cardoso">Rui Cardoso Tango Photography &middot; SCTC 2026</button></small>
+</section>
+
+<section class="paper interviews" id="interviews">
+  <div class="wrap">
+    <p data-edit="tiv-e" class="eyebrow">In conversation</p>
+    <h2 data-edit="tiv-h">Interviews</h2>
+    <div class="ivs">
+      <article class="iv">
+        <p class="eyebrow" data-edit="tiv0m">IMSO Tango &middot; video &middot; February 2025</p>
+        <h3 data-edit="tiv0t">When Tango Becomes Your Home</h3>
+        <p data-edit="tiv0s">My life as a nomad and why it is time for a platform like Mundo Tango, with a first look at it around 31:50.</p>
+        <p class="with">With <button type="button" class="pc" data-ph="nersesova">Yelizaveta Nersesova</button></p>
+        <a class="tl" href="https://youtu.be/5_o22RSSRVE" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+      </article>
+      <article class="iv">
+        <p class="eyebrow" data-edit="tiv1m">Humans of Tango &middot; podcast &middot; March 2025</p>
+        <h3 data-edit="tiv1t">Free-heeling, with Scott Boddye</h3>
+        <p data-edit="tiv1s">Letting go of everything but two suitcases in 2021, learning to dance in heels, my first teacher Daniela Borgialli, and building a home for tango dancers online.</p>
+        <p class="with">With <button type="button" class="pc" data-ph="sabatiuk">Liz Sabatiuk</button></p>
+        <a class="tl" href="https://humansoftango.podbean.com/e/free-heeling-with-scott-boddye/" target="_blank" rel="noopener">Listen to the episode &rarr;</a>
+      </article>
+      <article class="iv">
+        <p class="eyebrow" data-edit="tiv2m">DonAgucho &middot; video &middot; May 2024</p>
+        <h3 data-edit="tiv2t">Dancing both roles in high heels, all over the world, as a guy!</h3>
+        <p data-edit="tiv2s">Why I dance in heels: I love following, and dancing both roles builds empathy. I lead in heels too.</p>
+        <p class="with">With <button type="button" class="pc" data-ph="antonisse">Lucas Antonisse</button></p>
+        <a class="tl" href="https://www.youtube.com/watch?v=9jH4D7YohBk" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+      </article>
+      <article class="iv">
+        <p class="eyebrow" data-edit="tiv3m">DonAgucho &middot; video &middot; March 2024</p>
+        <h3 data-edit="tiv3t">Traveling the (tango) world as a digital nomad</h3>
+        <p data-edit="tiv3s">Dancing tango without borders: living out of two carry-ons and following the music from city to city.</p>
+        <p class="with">With <button type="button" class="pc" data-ph="antonisse">Lucas Antonisse</button></p>
+        <a class="tl" href="https://www.youtube.com/watch?v=KNNCzZXMvh4" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="paper work song" id="work" data-song="4" style="padding-top:0">
+  <span id="it"></span>
+  <figure class="opener mane">
+    <picture>
+      <source media="(max-aspect-ratio: 4/5)" srcset="img/ap-work-p.webp" width="900" height="1351">
+      <img src="img/ap-work.webp" width="1600" height="1067" alt="" loading="lazy" style="object-position:40% 50%">
+    </picture>
+    <div class="t" aria-hidden="true"><div class="wrap"><p class="eyebrow"><span class="tg">Fourth song</span><span class="pl">Part one</span></p><p>The work</p></div></div>
+    <small class="cr"><button type="button" class="pc" data-ph="parotidis">Alexandros Parotidis &middot; Kolašin 2025</button></small>
+  </figure>
+  <div class="wrap grid">
+    <div>
+      <p data-edit="t038" class="eyebrow"><span class="tg">Fourth song &middot; The work</span><span class="pl">Work</span></p>
+      <h2 data-edit="t039">I keep the doors open for the <em>right people.</em></h2>
+    </div>
+    <div class="body">
+      <p data-edit="t040" class="sum">By day I run IT, Security, Compliance and identity for teams that work from everywhere.</p>
+      <p data-edit="t050">On someone&rsquo;s first day, their laptop, their accounts and their apps are already waiting for them. When something breaks, I&rsquo;m the one who answers. When it&rsquo;s time to go, I close the doors behind them, kindly and completely.</p>
+      <div class="now not-tech">
+        <b data-edit="t051">Now</b>
+        <p data-edit="t052" style="margin:0">I&rsquo;m the IT Operations Manager at <a href="https://www.intuscare.com/" target="_blank" rel="noopener">IntusCare</a>. They build technology for PACE, the all-inclusive care programs for older adults. My job is to make sure the people doing that work have what they need, safely, wherever they are.</p>
+      </div>
+      <p data-edit="t053" class="before not-tech">Before IntusCare: Vendr, Granular, Percolate, Prologis and PresenceLearning.</p>
+      <div class="tech-only jobs-wrap"><h3>Where I&rsquo;ve worked</h3>
+          <ol class="jobs">
+            <li>
+              <p class="when">February 2026&ndash;now</p>
+              <div>
+                <h3 class="co">IntusCare</h3>
+                <p class="rl">IT Operations Manager</p>
+                <ul><li>Built and maintain a 20+ platform SaaS integration layer (Microsoft Entra, Atlassian, Slack, GitHub, Zendesk, Files.com, Drata, Gong, and 15+ more), including 20+ custom MCP servers and 7+ CLI tools</li><li>Built a 76-tool Microsoft Entra ID integration covering user/group provisioning, SAML/SSO, SCIM, app registrations, licensing, and security roles</li><li>Rolled out SSO/SCIM across Files.com, GitHub, and Litmos; diagnosed and fixed a data-quality gap that was silently blocking new-hire provisioning</li><li>Designed and launched a new IT Help Center on Jira Service Management with a self-service knowledge base and automated ticket routing</li><li>Designed and shipped a 26-agent automation framework for IT/security operations with a safety-gate verification layer and regression test suite</li><li>Led the transition from an outsourced MSP to in-house IT support: built escalation-intelligence tooling, ran fleet audits, designed and executed the cutover</li><li>Led incident response for a phishing incident and built the eDiscovery and mail-purge runbook now used as the standard playbook</li></ul>
+              </div>
+            </li>
+            <li>
+              <p class="when">July 2021&ndash;January 2024</p>
+              <div>
+                <h3 class="co">Vendr (acquired Blissfully)</h3>
+                <p class="rl">Senior IT Manager</p>
+                <ul><li>Led IT integration and SaaS consolidation post-acquisition</li><li>Spearheaded SOC 2 compliance management using Vanta for continuous monitoring and audit readiness</li><li>Scaled IT operations from 150 to 450 employees, building internal help desk team</li><li>Implemented Okta IAM for user authentication, access control, and automated provisioning workflows</li><li>Managed 180+ SaaS applications, achieving $60K+ cost savings through audits and license optimization</li><li>Deployed Kandji for device security and Crowdstrike for endpoint protection company-wide</li><li>Hired and managed remote IT support team for daily help desk operations and user lifecycle management</li><li>Collaborated with C-level executives to align IT strategy with company objectives</li></ul>
+              </div>
+            </li>
+            <li>
+              <p class="when">August 2019&ndash;July 2021</p>
+              <div>
+                <h3 class="co">Granular</h3>
+                <p class="rl">IT Manager</p>
+                <ul><li>Managed full IT infrastructure supporting 300 employees across two-floor office relocation</li><li>Implemented Okta IAM centralizing access control and improving organization-wide security</li><li>Deployed SentinelOne for endpoint security and Jamf for Apple device management</li><li>Managed 100+ SaaS applications using Blissfully, optimizing licenses and eliminating redundant tools</li><li>Developed disaster recovery plans and conducted regular security audits</li></ul>
+              </div>
+            </li>
+            <li>
+              <p class="when">October 2018&ndash;August 2019</p>
+              <div>
+                <h3 class="co">Percolate by Seismic</h3>
+                <p class="rl">IT Systems Manager</p>
+                <ul><li>Conducted comprehensive SaaS audit, reducing applications from 300 to 100</li><li>Managed Okta IAM for identity management and Jamf for Apple device compliance</li><li>Automated onboarding/offboarding processes using Okta, improving efficiency</li></ul>
+              </div>
+            </li>
+            <li>
+              <p class="when">July 2015&ndash;September 2017</p>
+              <div>
+                <h3 class="co">PresenceLearning</h3>
+                <p class="rl">Systems Administrator</p>
+                <ul><li>Managed IT infrastructure for telehealth services, ensuring HIPAA compliance</li><li>Implemented Okta IAM and administered Google Workspace and Zoom</li><li>Led IT infrastructure setup for new offices in San Francisco and Utah</li></ul>
+              </div>
+            </li>
+          </ol>
+
+<p class="cap" style="margin-top:16px">Okta (SSO, MFA, SCIM), Microsoft Entra ID, Role-Based Access Control (RBAC), Access Governance &middot; Kandji, Jamf Pro, Mosyle, NinjaOne, device provisioning and security &middot; SOC 2, HIPAA, Vanta, Drata, Crowdstrike, SentinelOne &middot; MCP (Model Context Protocol) server development, multi-agent orchestration, workflow automation &middot; Google Workspace, Slack, Zoom, Zendesk, Jira Service Management &middot; B.A., Arizona State University</p></div>
+      <form class="hire-form" id="hire" novalidate>
+        <h3 data-edit="thf-h">Hiring? Tell me about the role.</h3>
+        <div class="row2">
+          <label>Your name<input name="name" autocomplete="name" required></label>
+          <label>Your email<input name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <fieldset><legend>You are a</legend>
+          <label class="chip"><input type="radio" name="who" value="Recruiter" required> Recruiter</label>
+          <label class="chip"><input type="radio" name="who" value="Hiring manager"> Hiring manager</label>
+        </fieldset>
+        <label>Link to the job<input name="job" type="url" placeholder="https://" required></label>
+        <label>What interests you most about me?<textarea name="interest" rows="3" required></textarea></label>
+        <label>Why would I be a fit?<textarea name="fit" rows="3" required></textarea></label>
+        <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+        <button class="btn" type="submit">Send</button>
+        <p class="cap" id="hire-note" aria-live="polite">Or find me on <a href="https://www.linkedin.com/in/scottboddye" target="_blank" rel="noopener">LinkedIn</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div class="cortina">
+  <img src="img/ap-cortina.webp" width="1600" height="1067" alt="" loading="lazy">
+  <span class="dust" aria-hidden="true"></span>
+  <div class="wrap">
+    <p class="eyebrow"><span class="tg">Cortina</span><span class="pl">In my words</span></p>
+    <blockquote>It hasn&rsquo;t been about the steps, but you have to take them to be part of something <span class="magic">magical.</span></blockquote>
+  </div>
+  <small class="cr"><button type="button" class="pc" data-ph="parotidis">Alexandros Parotidis &middot; Kolašin 2025</button></small>
+</div>
+
+<section class="paper close" id="close">
+  <div class="wrap grid">
+    <div>
+      <p data-edit="t088" class="eyebrow"><span class="tg">The next tanda</span><span class="pl">Contact</span></p>
+      <h2 data-edit="t089" class="tg">Where are you dancing <em>next?</em></h2>
+      <h2 data-edit="t089p" class="pl">Let&rsquo;s <em>talk.</em></h2>
+      <p data-edit="t090" class="tg" style="max-width:44ch;font-size:clamp(19px,1.2vw + 10px,24px)">Tell me the city, the night, the floor. I&rsquo;ll meet you there, in heels or barefoot.</p>
+      <p data-edit="t090p" class="pl" style="max-width:44ch;font-size:clamp(19px,1.2vw + 10px,24px)">Hiring, building something together, or just saying hello? Write to me.</p>
+      <a data-edit="t091" class="btn" href="https://www.mundotango.life/tango_nomad" target="_blank" rel="noopener">Tell me where you&rsquo;re dancing &rarr;</a>
+      <div class="links">
+        <a data-edit="t095" class="tl" href="https://www.mundotango.life/tango_nomad" target="_blank" rel="noopener">Mundo Tango</a>
+        <a data-edit="t094" class="tl" href="https://www.linkedin.com/in/scottboddye" target="_blank" rel="noopener">LinkedIn</a>
+        <a data-edit="t096" class="tl" href="https://www.instagram.com/scott_the_tango_nomad/" target="_blank" rel="noopener">Instagram</a>
+        <a data-edit="t097f" class="tl" href="https://www.facebook.com/sboddye/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div>
+      <figure class="fig lead-only" style="aspect-ratio:3/4"><img src="img/ap-close.webp" width="900" height="1200" alt="Scott laughing between two horses, a chestnut nuzzling his blazer, low sun in the trees" loading="lazy"><figcaption class="cr"><button type="button" class="pc" data-ph="parotidis" data-edit="t097">Alexandros Parotidis &middot; Kolašin 2025</button></figcaption></figure>
+      <figure class="fig studio follow-only" style="aspect-ratio:3/4"><img src="img/studio-collar.webp" width="1000" height="1500" alt="Scott with hands at his collar, direct gaze, burgundy against black" loading="lazy"><figcaption class="cr"><button type="button" class="pc" data-ph="piola" data-edit="t098">Gustavo Piola, Buenos Aires 2024</button></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<dialog class="phcard wide" id="tangocard" aria-labelledby="tg-h">
+  <form method="dialog"><button class="x" aria-label="Close">&times;</button></form>
+  <p class="eyebrow">A two-minute history</p>
+  <h3 id="tg-h">What is tango?</h3>
+  <p>Tango was born in the late 1800s in the port neighborhoods of Buenos Aires and Montevideo, on the R&iacute;o de la Plata, where immigrants from Italy and Spain met African and criollo music and dance. It started in working-class dance halls and spread to Paris before the First World War.</p>
+  <p>Its golden age ran from the mid-1930s to the mid-1950s, when big orchestras like D&rsquo;Arienzo, Di Sarli, Troilo and Pugliese filled dance halls every night. After a long quiet spell, the stage show <em>Tango Argentino</em> (Paris 1983, Broadway 1985) brought it back to the world. In 2009 UNESCO listed tango as Intangible Cultural Heritage of Humanity.</p>
+  <p>Today it is danced socially, improvised, in a close embrace: one person leads, one follows, and more and more of us dance both. A <em>milonga</em> is a tango dance night; a <em>marathon</em> is a weekend of them.</p>
+  <h4 class="tl-h">My tango cities</h4>
+  <!--TIMELINE:START--><ol class="tl-years"><li><b>Before 2021</b><span><a href="https://www.mundotango.life/cities/phoenix-tango" target="_blank" rel="noopener">Phoenix</a> &middot; <a href="https://www.mundotango.life/cities/new-york-tango" target="_blank" rel="noopener">New York</a> &middot; <a href="https://www.mundotango.life/cities/san-francisco-tango" target="_blank" rel="noopener">San Francisco</a></span></li><li><b>2021</b><span><a href="https://www.mundotango.life/cities/chicago-tango" target="_blank" rel="noopener">Chicago</a> &middot; New York City &middot; <a href="https://www.mundotango.life/cities/raleigh-tango" target="_blank" rel="noopener">Raleigh</a> &middot; <a href="https://www.mundotango.life/cities/oakland-tango" target="_blank" rel="noopener">Oakland</a> &middot; <a href="https://www.mundotango.life/cities/denver-tango" target="_blank" rel="noopener">Denver</a> &middot; <a href="https://www.mundotango.life/cities/rotterdam-tango" target="_blank" rel="noopener">Rotterdam</a> &middot; <a href="https://www.mundotango.life/cities/paris-tango" target="_blank" rel="noopener">Paris</a> &middot; Sayulita &middot; <a href="https://www.mundotango.life/cities/cancun-tango" target="_blank" rel="noopener">Cancun</a> &middot; <a href="https://www.mundotango.life/cities/heidelberg-tango" target="_blank" rel="noopener">Heidelberg</a> &middot; Salerno &middot; <a href="https://www.mundotango.life/cities/naples-tango" target="_blank" rel="noopener">Naples</a> &middot; <a href="https://www.mundotango.life/cities/rome-tango" target="_blank" rel="noopener">Rome</a> &middot; <a href="https://www.mundotango.life/cities/stockholm-tango" target="_blank" rel="noopener">Stockholm</a> &middot; <a href="https://www.mundotango.life/cities/krakow-tango" target="_blank" rel="noopener">Kraków</a></span></li><li><b>2022</b><span><a href="https://www.mundotango.life/cities/buenos-aires-tango" target="_blank" rel="noopener">Buenos Aires</a> &middot; <a href="https://www.mundotango.life/cities/sao-paulo-tango" target="_blank" rel="noopener">São Paulo</a> &middot; Copacabana &middot; Ilha Grande &middot; <a href="https://www.mundotango.life/cities/istanbul-tango" target="_blank" rel="noopener">Istanbul</a> &middot; London &middot; <a href="https://www.mundotango.life/cities/turin-tango" target="_blank" rel="noopener">Turin</a> &middot; <a href="https://www.mundotango.life/cities/krakow-tango" target="_blank" rel="noopener">Kraków</a> &middot; <a href="https://www.mundotango.life/cities/paris-tango" target="_blank" rel="noopener">Paris</a> &middot; <a href="https://www.mundotango.life/cities/pula-tango" target="_blank" rel="noopener">Pula</a> &middot; <a href="https://www.mundotango.life/cities/porec-tango" target="_blank" rel="noopener">Poreč</a> &middot; <a href="https://www.mundotango.life/cities/naples-tango" target="_blank" rel="noopener">Naples</a> &middot; Mallorca &middot; <a href="https://www.mundotango.life/cities/portland-tango" target="_blank" rel="noopener">Portland</a> &middot; New York City &middot; <a href="https://www.mundotango.life/cities/sarasota-tango" target="_blank" rel="noopener">Sarasota</a></span></li><li><b>2023</b><span><a href="https://www.mundotango.life/cities/lima-tango" target="_blank" rel="noopener">Lima</a> &middot; <a href="https://www.mundotango.life/cities/buenos-aires-tango" target="_blank" rel="noopener">Buenos Aires</a> &middot; <a href="https://www.mundotango.life/cities/nice-tango" target="_blank" rel="noopener">Nice</a> &middot; <a href="https://www.mundotango.life/cities/turin-tango" target="_blank" rel="noopener">Turin</a> &middot; Brindisi &middot; <a href="https://www.mundotango.life/cities/istanbul-tango" target="_blank" rel="noopener">Istanbul</a> &middot; <a href="https://www.mundotango.life/cities/porec-tango" target="_blank" rel="noopener">Poreč</a> &middot; <a href="https://www.mundotango.life/cities/kolasin-tango" target="_blank" rel="noopener">Kolašin</a> &middot; <a href="https://www.mundotango.life/cities/tirana-tango" target="_blank" rel="noopener">Tirana</a> &middot; Corfu &middot; Lefkada &middot; Kefalonia &middot; <a href="https://www.mundotango.life/cities/krakow-tango" target="_blank" rel="noopener">Kraków</a> &middot; Mount Shasta &middot; <a href="https://www.mundotango.life/cities/san-clemente-tango" target="_blank" rel="noopener">San Clemente</a> &middot; New York City</span></li><li><b>2024</b><span>Carlsbad &middot; McCloud &middot; Seminyak &middot; <a href="https://www.mundotango.life/cities/phnom-penh-tango" target="_blank" rel="noopener">Phnom Penh</a> &middot; <a href="https://www.mundotango.life/cities/kuta-tango" target="_blank" rel="noopener">Kuta</a> &middot; <a href="https://www.mundotango.life/cities/busan-tango" target="_blank" rel="noopener">Busan</a> &middot; <a href="https://www.mundotango.life/cities/seoul-tango" target="_blank" rel="noopener">Seoul</a> &middot; <a href="https://www.mundotango.life/cities/buenos-aires-tango" target="_blank" rel="noopener">Buenos Aires</a></span></li><li><b>2025</b><span><a href="https://www.mundotango.life/cities/rome-tango" target="_blank" rel="noopener">Rome</a> &middot; <a href="https://www.mundotango.life/cities/madrid-tango" target="_blank" rel="noopener">Madrid</a> &middot; Torrevieja &middot; <a href="https://www.mundotango.life/cities/lyon-tango" target="_blank" rel="noopener">Lyon</a> &middot; <a href="https://www.mundotango.life/cities/istanbul-tango" target="_blank" rel="noopener">Istanbul</a> &middot; <a href="https://www.mundotango.life/cities/belgrade-tango" target="_blank" rel="noopener">Belgrade</a> &middot; <a href="https://www.mundotango.life/cities/porec-tango" target="_blank" rel="noopener">Poreč</a> &middot; Lastovo &middot; <a href="https://www.mundotango.life/cities/kolasin-tango" target="_blank" rel="noopener">Kolašin</a> &middot; Budva &middot; <a href="https://www.mundotango.life/cities/tirana-tango" target="_blank" rel="noopener">Tirana</a> &middot; <a href="https://www.mundotango.life/cities/heraklion-tango" target="_blank" rel="noopener">Heraklion</a> &middot; <a href="https://www.mundotango.life/cities/kalamata-tango" target="_blank" rel="noopener">Kalamata</a> &middot; <a href="https://www.mundotango.life/cities/athens-tango" target="_blank" rel="noopener">Athens</a> &middot; McCloud &middot; <a href="https://www.mundotango.life/cities/san-clemente-tango" target="_blank" rel="noopener">San Clemente</a></span></li><li><b>2026</b><span><a href="https://www.mundotango.life/cities/berlin-tango" target="_blank" rel="noopener">Berlin</a> &middot; <a href="https://www.mundotango.life/cities/barcelona-tango" target="_blank" rel="noopener">Barcelona</a> &middot; <a href="https://www.mundotango.life/cities/madrid-tango" target="_blank" rel="noopener">Madrid</a> &middot; <a href="https://www.mundotango.life/cities/buenos-aires-tango" target="_blank" rel="noopener">Buenos Aires</a></span></li></ol><!--TIMELINE:END-->
+  <p class="cap">Links open each city&rsquo;s public page on Mundo Tango.</p>
+</dialog>
+
+<dialog class="phcard" id="phcard" aria-labelledby="ph-name">
+  <form method="dialog"><button class="x" aria-label="Close">&times;</button></form>
+  <p class="eyebrow" id="ph-role">Photographer</p>
+  <h3 id="ph-name"></h3>
+  <p id="ph-about"></p>
+  <p class="ask"><b>Credit</b><span id="ph-ask"></span></p>
+  <div class="links" id="ph-links"></div>
+  <div class="shoot" id="ph-shoot" hidden><h4 id="ph-shoot-h">Their work</h4><div class="g" id="ph-grid"></div></div>
+</dialog>
+
+<footer>
+  <div class="wrap r">
+    <span>&copy; 2026 Scott Boddye</span>
+    <span>Static page, no tracking. Forest photographs: Alexandros Parotidis. Buenos Aires park: Alex Robledo. Studio: Gustavo Piola. Festival photographs &copy; their photographers.</span>
+  </div>
+</footer>
+
+<script>
+/* 1) Lead / Follow: the whole page changes accent, portrait and lines. A band of sunlight sweeps from the button and one blue feather drifts down. Remembered if storage works; ?as=follow deep-links. */
+(function(){
+  var root=document.documentElement,btns=[].slice.call(document.querySelectorAll('.role button'));
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function paint(r){root.setAttribute('data-role',r);btns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.role===r))})}
+  function set(r,save,from){
+    if(root.getAttribute('data-role')===r)return;
+    if(save){try{localStorage.setItem('role',r)}catch(e){}}
+    if(!reduce&&from){
+      var b=from.getBoundingClientRect(),f=document.createElement('span');
+      f.className='feather';f.setAttribute('aria-hidden','true');f.style.left=(b.left+b.width/2-14)+'px';f.style.top=(b.bottom+4)+'px';
+      f.innerHTML='<svg viewBox="0 0 28 56" width="28" height="56"><defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b47a"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><path d="M14 2C24 12 25 30 15 46L14 54 13 46C3 30 4 12 14 2Z" fill="url(#fg)" opacity=".9"/><path d="M14 6V54" stroke="#f5efe0" stroke-width=".8" opacity=".7"/></svg>';
+      f.addEventListener('animationend',function(){f.remove()});document.body.appendChild(f);
+    }
+    if(document.startViewTransition&&!reduce&&from)document.startViewTransition(function(){paint(r)});
+    else paint(r);
+  }
+  var q=null;try{q=new URLSearchParams(location.search).get('as')}catch(e){}
+  var s=null;try{s=localStorage.getItem('role')}catch(e){}
+  var init=(q==='follow'||q==='lead')?q:(s==='follow'||s==='lead'?s:'lead');
+  paint(init);
+  btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.role,true,b)})});
+})();
+/* 1b) Who's visiting: tango / tech / curious. Reorders the page (CSS order) and swaps tango words for plain ones.
+   Remembered if storage works; ?for=tech deep-links. No choice = the tango page. */
+(function(){
+  var root=document.documentElement,bs=[].slice.call(document.querySelectorAll('.pick button'));
+  function paint(a){if(a)root.setAttribute('data-aud',a);bs.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.aud===a))})}
+  var q=null;try{q=new URLSearchParams(location.search).get('for')}catch(e){}
+  var s=null;try{s=localStorage.getItem('aud')}catch(e){}
+  var ok=function(v){return v==='tango'||v==='tech'||v==='curious'};
+  paint(ok(q)?q:(ok(s)?s:null));
+  bs.forEach(function(b){b.addEventListener('click',function(){
+    try{localStorage.setItem('aud',b.dataset.aud)}catch(e){}
+    var go=function(){paint(b.dataset.aud)};
+    if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.startViewTransition(go);else go();
+  })});
+})();
+/* 2) Photo strip arrows. */
+(function(){
+  var tr=document.getElementById('track'),pv=document.getElementById('prev'),nx=document.getElementById('next');
+  if(!tr)return;
+  function by(d){tr.scrollBy({left:d*Math.min(tr.clientWidth*.8,720),behavior:'smooth'})}
+  pv.addEventListener('click',function(){by(-1)});nx.addEventListener('click',function(){by(1)});
+})();
+/* 3) The map lives in road-map.html and is fetched when it comes within 800px of view, so the first paint stays light.
+   Then the year picker: plays once on first view; any touch, focus or click stops it. Announces changes only after you use it. */
+(function(){
+  var slot=document.getElementById('mapslot');if(!slot)return;
+  if(slot.querySelector('.road-map')){years();mapUI();return}  /* already inlined (the private preview build) */
+  function load(){fetch(slot.dataset.src).then(function(r){return r.ok?r.text():''}).then(function(h){if(h){slot.innerHTML=h;years();mapUI()}})}
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();load()}},{rootMargin:'800px'});io.observe(slot)}else load();
+})();
+/* Map: zoom (buttons, ctrl/pinch-wheel), drag to move when zoomed, tap a city for its pop-out. */
+function mapUI(){
+  var svg=document.querySelector('#mapslot .road-map'),pop=document.getElementById('mappop');if(!svg)return;
+  var full=svg.getAttribute('viewBox').split(' ').map(Number),vb=full.slice();
+  function set(){svg.setAttribute('viewBox',vb.join(' '));svg.classList.toggle('zoomed',vb[2]<full[2]-1)}
+  function zoom(f,cx,cy){var w=Math.min(full[2],Math.max(full[2]/12,vb[2]*f)),h=w*full[3]/full[2];
+    if(cx==null){cx=vb[0]+vb[2]/2;cy=vb[1]+vb[3]/2}
+    vb=[Math.max(0,Math.min(full[2]-w,cx-(cx-vb[0])*w/vb[2])),Math.max(0,Math.min(full[3]-h,cy-(cy-vb[1])*h/vb[3])),w,h];set()}
+  document.querySelectorAll('.mapctl button').forEach(function(b){b.addEventListener('click',function(){
+    if(b.dataset.z==='in')zoom(.6);else if(b.dataset.z==='out')zoom(1/.6);else{vb=full.slice();set()}})});
+  function pt(e){var r=svg.getBoundingClientRect();return[vb[0]+(e.clientX-r.left)/r.width*vb[2],vb[1]+(e.clientY-r.top)/r.height*vb[3]]}
+  svg.addEventListener('wheel',function(e){if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();var p=pt(e);zoom(e.deltaY<0?.85:1/.85,p[0],p[1])},{passive:false});
+  var drag=null;
+  svg.addEventListener('pointerdown',function(e){if(!svg.classList.contains('zoomed')||e.target.closest('.pt[data-city]'))return;drag=[e.clientX,e.clientY,vb[0],vb[1]];svg.classList.add('dragging');svg.setPointerCapture(e.pointerId)});
+  svg.addEventListener('pointermove',function(e){if(!drag)return;var r=svg.getBoundingClientRect();
+    vb[0]=Math.max(0,Math.min(full[2]-vb[2],drag[2]-(e.clientX-drag[0])/r.width*vb[2]));vb[1]=Math.max(0,Math.min(full[3]-vb[3],drag[3]-(e.clientY-drag[1])/r.height*vb[3]));set()});
+  svg.addEventListener('pointerup',function(){drag=null;svg.classList.remove('dragging')});
+  function open(c){var d=c.dataset,box=svg.parentNode.parentNode.getBoundingClientRect(),cr=c.getBoundingClientRect();
+    pop.innerHTML='<button class="x" aria-label="Close">&times;</button><h4></h4><p class="m"></p>'+(d.mt?'<a class="tl" target="_blank" rel="noopener">Tango in this city on Mundo Tango &rarr;</a>':'<p class="cap" style="margin:0">No Mundo Tango city page yet.</p>');
+    pop.querySelector('h4').textContent=d.city;pop.querySelector('.m').textContent=d.country+' \u00b7 '+d.when+' \u00b7 '+d.nights+(d.nights==='1'?' night':' nights');
+    if(d.mt)pop.querySelector('a').href='https://www.mundotango.life/cities/'+d.mt;
+    pop.hidden=false;var x=cr.left-box.left+cr.width/2,y=cr.top-box.top+cr.height/2;
+    pop.style.left=Math.max(8,Math.min(box.width-pop.offsetWidth-8,x-pop.offsetWidth/2))+'px';pop.style.top=Math.max(8,Math.min(box.height-pop.offsetHeight-8,y+14))+'px';
+    pop.querySelector('.x').addEventListener('click',function(){pop.hidden=true;c.focus()});}
+  function focus(c){var x=+c.getAttribute('cx'),y=+c.getAttribute('cy');if(vb[2]>full[2]*.45){vb=[vb[0],vb[1],vb[2],vb[3]];zoom(.4/(vb[2]/full[2]),x,y)}var w=vb[2],h=vb[3];vb[0]=Math.max(0,Math.min(full[2]-w,x-w/2));vb[1]=Math.max(0,Math.min(full[3]-h,y-h/2));set()}
+  svg.addEventListener('click',function(e){var c=e.target.closest('.pt[data-city]');if(c){focus(c);open(c)}else pop.hidden=true});
+  svg.addEventListener('keydown',function(e){var c=e.target.closest&&e.target.closest('.pt[data-city]');if(c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(c)}});
+}
+function years(){
+  var map=document.querySelector('.road-map'),chips=[].slice.call(document.querySelectorAll('.ychip')),rows=[].slice.call(document.querySelectorAll('.yearlist li')),out=document.getElementById('readout'),bar=document.querySelector('.years');
+  if(!map||!chips.length)return;
+  var base=out.textContent;
+  function pick(y,scroll){
+    map.removeAttribute('data-year');
+    chips.forEach(function(c){c.setAttribute('aria-pressed',String(c.dataset.year===y))});
+    if(y){map.setAttribute('data-year',y);var r=rows.filter(function(li){return li.dataset.year===y})[0];out.textContent=r?r.textContent.replace(/^\s*\d{4}\s*/,y+': '):'';
+      if(scroll){var c=chips.filter(function(c){return c.dataset.year===y})[0];bar.scrollTo({left:Math.max(0,c.offsetLeft-16),behavior:'smooth'})}}
+    else out.textContent=base;
+  }
+  var timer=null,i=0;
+  function stop(){if(timer){clearInterval(timer);timer=null}}
+  ['pointerdown','focusin','keydown'].forEach(function(ev){bar.addEventListener(ev,stop)});
+  chips.forEach(function(c){c.addEventListener('click',function(){stop();out.setAttribute('aria-live','polite');pick(c.getAttribute('aria-pressed')==='true'?'':c.dataset.year,true)})});
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(!reduce&&'IntersectionObserver' in window){
+    var seen=false;
+    new IntersectionObserver(function(es){
+      if(es[0].isIntersecting&&!seen){seen=true;timer=setInterval(function(){
+        if(i>=chips.length){stop();pick('');return}
+        pick(chips[i++].dataset.year,true);
+      },2200)}
+    },{threshold:.5}).observe(document.querySelector('.mapbox'));
+  }
+}
+/* 4) Photographer cards. Credit wording comes from what each photographer told Scott (vault 20-tracks/boddye-com/photographer-credits-2026-10-25.md);
+   mt = their Mundo Tango pro page slug (mundotango.life/p/<slug>), shown only once the page exists. */
+(function(){
+  var PH={
+    parotidis:{name:'Alexandros Parotidis',role:'Tango photographer \u00b7 Europe',about:'Tango photographer working across Europe, available for events, workshops and festivals. Based in Alexandroupoli, Greece, where he also photographs weddings as Loveforwed. He shot the forest and horse series at <a href="https://www.mundotango.life/events/350593" target="_blank" rel="noopener">Summer Tango Camp</a> in <a href="https://www.mundotango.life/cities/kolasin-tango" target="_blank" rel="noopener">Kolašin</a>, Montenegro, in July 2025; the horses were his idea.',ask:'Alexandros Parotidis \u00b7 @tango.2',links:[['loveforwed.gr','https://loveforwed.gr/'],['info@loveforwed.gr','mailto:info@loveforwed.gr'],['Instagram @tango.2','https://www.instagram.com/tango.2/']],mt:null},
+    robledo:{name:'Alex Robledo & Carla Brandoni',role:'Photographers',about:'Photographers in Buenos Aires. Two cameras, one shared vision: this park shoot was in February 2025.',ask:'Alex Robledo & Carla Brandoni \u00b7 @otroalexrobledo, @carla.brandoni',links:[['Instagram @otroalexrobledo','https://www.instagram.com/otroalexrobledo/'],['Instagram @carla.brandoni','https://www.instagram.com/carla.brandoni/']],mt:null},
+    piola:{name:'Gustavo Piola',role:'Studio photographer',about:'Portrait studio in Buenos Aires. This studio session was in April 2024.',ask:'Gustavo Piola \u00b7 @studiogustavopiola',links:[['Instagram @studiogustavopiola','https://www.instagram.com/studiogustavopiola/']],mt:null},
+    firstsight:{name:'First Sight Films',role:'Event photographers',about:'Photography at El Motivo Tango Marathon in Los Angeles, February 2026.',ask:'First Sight Films \u00b7 El Motivo Tango Marathon',links:[['El Motivo Tango Marathon','https://www.instagram.com/elmotivo.tango/']],mt:null},
+    cardoso:{name:'Rui Cardoso',role:'Tango photographer',about:'Rui Cardoso Tango Photography. These photos are from SCTC, 2026.',ask:'Rui Cardoso Tango Photography',links:[['Rui Cardoso Tango Photography','https://www.instagram.com/RuiCardosoTangoPhotography/']],mt:null},
+    kim:{name:'Joonhyun Kim',role:'Event photographer',about:'Photography at the Busan Tango Marathon, South Korea, June 2024.',ask:'Joonhyun Kim',links:[],mt:null},
+    chino:{name:'chino',role:'Event photographer',about:'Signs his work \u201cA Bout de Shuffle\u201d. These photos are from the Indonesia Championship Preliminaries, June 2024.',ask:'chino \u00b7 A Bout de Shuffle',links:[],mt:null},
+    higos:{name:'Los Higos Tango Marathon',role:'Festival photography',about:'A tango marathon in Kalamata, Greece.',ask:'Los Higos Tango Marathon',links:[],mt:null},
+    sabatiuk:{name:'Liz Sabatiuk',role:'Podcast host',about:'Producer and host of Humans of Tango, a podcast since 2021 about who dances tango and why, and what their stories teach about connecting with people.',ask:'Humans of Tango',links:[['Humans of Tango','https://humansoftango.podbean.com/']],mt:null},
+    nersesova:{name:'Yelizaveta Nersesova',role:'Video host',about:'Host of IMSO Tango by Yelizaveta, a series of long conversations with tango dancers.',ask:'IMSO Tango by Yelizaveta',links:[['IMSO Tango on YouTube','https://www.youtube.com/@imsotango']],mt:null},
+    antonisse:{name:'Lucas Antonisse',role:'Interviewer \u00b7 YouTube',about:'Runs the YouTube channel DonAgucho: long conversations with tango dancers about nomad life, dancing both roles, and where tango is going. We have recorded three conversations together (March and May 2024, and December 2024 about Mundo Tango).',ask:'DonAgucho',links:[['DonAgucho on YouTube','https://www.youtube.com/user/DonAgucho/']],mt:null},
+  };
+  var SHOOT={};  /* photo sets not published yet */
+  var dlg=document.getElementById('phcard');if(!dlg||!dlg.showModal)return;
+  function $(id){return document.getElementById(id)}
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('.pc');if(!b)return;
+    var p=PH[b.dataset.ph];if(!p)return;
+    $('ph-role').textContent=p.role;$('ph-ask').parentNode.querySelector('b').textContent=/host|interview/i.test(p.role)?'Show':'Credit';$('ph-name').textContent=p.name;$('ph-about').innerHTML=p.about;  /* our own strings only, never viewer input */$('ph-ask').textContent=p.ask;
+    var L=$('ph-links');L.textContent='';
+    var all=p.links.slice();if(p.mt)all.unshift(['See their work on Mundo Tango','https://www.mundotango.life/p/'+p.mt]);
+    all.forEach(function(l,i){var a=document.createElement('a');a.className=(i===0&&p.mt)?'btn':'tl';a.href=l[1];a.textContent=l[0];a.target='_blank';a.rel='noopener';L.appendChild(a)});
+    var n=SHOOT[b.dataset.ph]||0,G=$('ph-grid');G.textContent='';$('ph-shoot').hidden=!n;dlg.classList.toggle('wide',!!n);
+    $('ph-shoot-h').textContent='Their work \u00b7 '+n+' photos from the shoot';
+    for(var i=1;i<=n;i++){var bt=document.createElement('button');bt.type='button';bt.setAttribute('aria-label','Enlarge photo '+i+' of '+n);
+      var im=document.createElement('img');im.loading='lazy';im.decoding='async';im.src='shoots/'+b.dataset.ph+'/'+String(i).padStart(3,'0')+'.webp';im.alt='Photo '+i+' of '+n+' by '+p.name;
+      bt.appendChild(im);bt.addEventListener('click',function(){this.classList.toggle('big');if(this.classList.contains('big'))this.scrollIntoView({block:'nearest',behavior:'smooth'})});G.appendChild(bt)}
+    dlg.showModal();dlg.scrollTop=0;
+  });
+  dlg.addEventListener('click',function(e){var r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close()});  /* click on the backdrop closes it */
+})();
+/* 4b) What is tango? pop-out */
+(function(){var d=document.getElementById('tangocard');if(!d||!d.showModal)return;
+  document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.tango-q')){d.showModal();d.scrollTop=0}});
+  d.addEventListener('click',function(e){var r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()});
+})();
+/* 4c) Hiring form -> Scott's Mundo Tango inbox (POST /api/hire-inquiry, boddye.com origins only; urlencoded = no preflight).
+   If Mundo Tango can't be reached, it falls back to an email with every field filled in. */
+(function(){var f=document.getElementById('hire');if(!f)return;var note=document.getElementById('hire-note'),btn=f.querySelector('button[type=submit]');
+  function mail(d){var body='Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nI am a: '+d.get('who')+'\nJob: '+d.get('job')+'\n\nWhat interests me most about you:\n'+d.get('interest')+'\n\nWhy you would be a fit:\n'+d.get('fit')+'\n';
+    location.href='mailto:scott@boddye.com?subject='+encodeURIComponent('Role for you: '+d.get('job'))+'&body='+encodeURIComponent(body);
+    note.textContent='Your email app should open with everything filled in.'}
+  f.addEventListener('submit',function(e){e.preventDefault();
+    if(!f.checkValidity()){f.reportValidity();return}
+    var d=new FormData(f);btn.disabled=true;note.textContent='Sending...';
+    fetch('https://www.mundotango.life/api/hire-inquiry',{method:'POST',body:new URLSearchParams(d)})
+      .then(function(r){return r.json().then(function(j){if(!r.ok||!j.success)throw new Error(j.error||r.status)})})
+      .then(function(){f.reset();note.textContent='Thank you. Scott will read it soon.'})
+      .catch(function(){mail(d)})
+      .then(function(){btn.disabled=false});
+  });
+})();
+/* 5) Tanda dial: the nav's four dots fill as you pass each song. */
+(function(){
+  if(!('IntersectionObserver' in window))return;
+  var root=document.documentElement;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)root.setAttribute('data-song',e.target.dataset.song)})},{rootMargin:'-50% 0px -50% 0px'});  /* the song crossing the middle of the screen */
+  [].forEach.call(document.querySelectorAll('.song'),function(s){io.observe(s)});
+})();
+/* 6) Magic pass: quiet reveals, one glint per headline, stage light on the hero, light that follows the pointer. Nothing runs under reduced-motion. */
+(function(){
+  var root=document.documentElement;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  if('IntersectionObserver' in window){
+    var sel='.paper h2,.paper .eyebrow,.paper .top p,.paper .facts li,.paper .rolecap,.paper .bridge,.paper .iv,.paper .hire-form,.road h2,.mt h2,.mt p,.readout,.close h2,.close p';
+    var els=[].slice.call(document.querySelectorAll(sel));
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;t.classList.add('mg-in');io.unobserve(t);
+      var g=t.matches('h2')?t.querySelector('em'):null;if(g)g.classList.add('glint')})},{threshold:.2,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(el,i){el.classList.add('mg');el.style.setProperty('--d',(i%4)*.09+'s');io.observe(el)});
+    root.classList.add('mg-on');
+    setTimeout(function(){els.forEach(function(el){el.classList.add('mg-in')})},9000);  /* safety: never leave anything hidden */
+  }
+  var he=document.querySelector('.hero h1 em');if(he)he.classList.add('glint');
+  if(fine){
+    var h=document.querySelector('.hero'),st=document.createElement('span');
+    if(h){st.className='stage';st.setAttribute('aria-hidden','true');h.appendChild(st);
+      h.addEventListener('pointermove',function(e){var r=h.getBoundingClientRect();st.style.setProperty('--mx',(e.clientX-r.left)+'px');st.style.setProperty('--my',(e.clientY-r.top)+'px')})}
+    document.addEventListener('pointermove',function(e){var c=e.target.closest&&e.target.closest('.iv');if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
+    [].forEach.call(document.querySelectorAll('.btn'),function(b){
+      b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.translate=((e.clientX-r.left-r.width/2)*.08)+'px '+((e.clientY-r.top-r.height/2)*.18)+'px'});
+      b.addEventListener('pointerleave',function(){b.style.translate=''})});
+  }
+})();
+</script>
+</body>
+</html>
